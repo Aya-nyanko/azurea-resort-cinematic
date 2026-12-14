@@ -1,0 +1,21 @@
+# Local production files
+.DS_Store
+/node_modules/
+/.cache/
+/work/
+/evidence/
+/masters/
+/videos/
+/planning/
+/references/
+/docs/*
+!/docs/TECHNICAL.md
+!/docs/DEVELOPMENT.md
+*.zip
+*.bak
+.env
+.env.*
+
+# The release is assembled from website/ into the repository root.
+# Keep production files under website/ out of a project-root git add.
+/website/
