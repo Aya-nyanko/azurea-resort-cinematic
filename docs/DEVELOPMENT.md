@@ -1,5 +1,7 @@
 # Development Journal · Cinematic Experience
 
+[公開サイト](https://aya-nyanko.github.io/azurea-resort-cinematic/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-cinematic)
+
 ## Brief & References · 企画と参照資料
 
 リゾートの紹介を、室内から海へ視点が開く短い旅として設計した。映像版では外部の参考サイトを制作資料に採用していない。客室、テラス、プール、海上、建築の昼・夕・夜のマスターを照合し、開口部、水面、水平線を視線の軸にした。

@@ -16,10 +16,10 @@ AZURÉAは、ドバイの海辺に架空の高級リゾートを構想したAya 
 
 ## Status · 制作状況
 
-ローカル試作を検証済み。客室中盤の映像にある二重像と、プールから空撮への視点差は改良対象です。公開サイトURLは未発行です。
+ローカル試作を検証済み。客室中盤の映像にある二重像と、プールから空撮への視点差は改良対象です。公開サイトはGitHub Pagesで閲覧できます。
 
-**関連作品**　AZURÉA — Real-time 3D Experiment（公開予定）  
-[関連リポジトリ候補をGitHubで探す](https://github.com/Aya-nyanko?tab=repositories&q=azurea-resort-3d)
+- [公開サイト](https://aya-nyanko.github.io/azurea-resort-cinematic/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-cinematic)
+- 関連作品 [AZURÉA — Real-time 3D Experiment](https://aya-nyanko.github.io/azurea-resort-3d/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-3d)
 
 [TECHNICAL · 技術仕様](docs/TECHNICAL.md) · [DEVELOPMENT · 制作記録](docs/DEVELOPMENT.md)
 

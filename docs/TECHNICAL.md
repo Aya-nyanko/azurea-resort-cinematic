@@ -1,5 +1,7 @@
 # Technical Specification · Cinematic Experience
 
+[公開サイト](https://aya-nyanko.github.io/azurea-resort-cinematic/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-cinematic)
+
 ## Architecture · システム構成
 
 静的サイト。HTMLの画像とアンカーを基礎に、CSSのstickyステージ、JavaScript、Canvas 2D、同梱のGSAP / ScrollTrigger 3.13.0を追加しています。生成映像の光や材質を保ちつつ、閲覧者が任意の位置に戻れるよう連番を選びました。実行時の動画・音声要素や生成サービスへの通信はありません。
